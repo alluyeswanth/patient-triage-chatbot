@@ -1,0 +1,137 @@
+"""DEMO sample specialists for development only. These are NOT real medical providers.
+
+Columns: doctor_id, name, specialty (department), qualification, experience_years,
+available_days, slot_times, description, active.
+IDs SP001-SP018 are kept stable from earlier versions so existing appointments stay valid.
+"""
+
+SAMPLE_SPECIALISTS = [
+    # ---- Cardiology (Cardiologist) ----
+    ("SP001", "Dr. Ananya Rao", "Cardiology", "MD, DM Cardiology", 14, "Mon,Wed,Fri", "09:00,10:00,11:00",
+     "Heart rhythm problems, blood pressure and chest discomfort follow-up.", True),
+    ("SP002", "Dr. Vikram Shah", "Cardiology", "MD, DM Cardiology", 9, "Tue,Thu", "14:00,15:00,16:00",
+     "Preventive cardiology and heart failure clinic.", True),
+    ("SP019", "Dr. Anil Kumar", "Cardiology", "MD, DM Cardiology", 18, "Mon,Thu", "10:00,11:00,12:00",
+     "Coronary artery disease and post heart-attack care.", True),
+    ("SP020", "Dr. Meera Sharma", "Cardiology", "MD, DNB Cardiology", 11, "Wed,Sat", "09:30,10:30",
+     "Hypertension and heart disease in women.", True),
+    ("SP021", "Dr. Rahul Reddy", "Cardiology", "MD, DM Cardiology", 7, "Tue,Fri", "15:00,16:00",
+     "Echocardiography and valve disease follow-up.", True),
+    # ---- Dermatology ----
+    ("SP003", "Dr. Meera Iyer", "Dermatology", "MD Dermatology", 10, "Mon,Thu", "10:00,11:00,12:00",
+     "Skin rashes, acne, eczema and allergies of the skin.", True),
+    ("SP022", "Dr. Pooja Nair", "Dermatology", "MD Dermatology, Venereology & Leprosy", 8, "Tue,Fri",
+     "14:00,15:00", "Psoriasis, fungal and bacterial skin infections.", True),
+    ("SP023", "Dr. Farhan Ali", "Dermatology", "DNB Dermatology", 5, "Wed,Sat", "11:00,12:00",
+     "Hair loss, pigmentation and mole checks.", True),
+    # ---- Orthopedics ----
+    ("SP004", "Dr. Arjun Menon", "Orthopedics", "MS Orthopedics", 15, "Tue,Fri", "09:30,10:30,11:30",
+     "Joint, bone, back and sports injuries.", True),
+    ("SP024", "Dr. Ramesh Iyer", "Orthopedics", "MS Orthopedics, Fellowship in Spine Surgery", 20,
+     "Mon,Wed", "14:00,15:00", "Back pain, neck pain and spine problems.", True),
+    ("SP025", "Dr. Kavitha Shetty", "Orthopedics", "DNB Orthopedics", 6, "Thu,Sat", "10:00,11:00",
+     "Fractures, sprains and knee problems.", True),
+    # ---- Neurology ----
+    ("SP005", "Dr. Kavya Reddy", "Neurology", "MD, DM Neurology", 12, "Wed,Sat", "10:00,11:00",
+     "Migraine, numbness, dizziness and nerve disorders.", True),
+    ("SP026", "Dr. Sanjay Mehta", "Neurology", "MD, DM Neurology", 17, "Mon,Thu", "15:00,16:00",
+     "Epilepsy and seizure follow-up clinic.", True),
+    ("SP027", "Dr. Leena Thomas", "Neurology", "DNB Neurology", 8, "Tue,Fri", "09:00,10:00",
+     "Parkinson's disease, tremor and memory problems.", True),
+    # ---- ENT ----
+    ("SP006", "Dr. Rahul Nair", "ENT", "MS ENT", 9, "Mon,Tue,Thu", "15:00,16:00",
+     "Ear, nose, throat and sinus problems.", True),
+    ("SP028", "Dr. Geeta Bhat", "ENT", "MS ENT", 13, "Wed,Fri", "10:00,11:00",
+     "Hearing loss and balance problems.", True),
+    ("SP029", "Dr. Naveen Joseph", "ENT", "DNB ENT", 6, "Sat", "09:00,10:00,11:00",
+     "Sinusitis, tonsil and voice problems.", True),
+    # ---- Gastroenterology ----
+    ("SP007", "Dr. Priya Das", "Gastroenterology", "MD, DM Gastroenterology", 11, "Wed,Fri", "09:00,10:00",
+     "Stomach pain, acid reflux and bowel problems.", True),
+    ("SP030", "Dr. Ashok Verma", "Gastroenterology", "MD, DM Hepatology", 19, "Mon,Thu", "11:00,12:00",
+     "Liver disease, hepatitis and cirrhosis (hepatologist).", True),
+    ("SP031", "Dr. Shalini Gupta", "Gastroenterology", "DNB Gastroenterology", 7, "Tue,Sat", "14:00,15:00",
+     "Gastritis, ulcers and endoscopy.", True),
+    # ---- Pediatrics ----
+    ("SP008", "Dr. Sneha Kulkarni", "Pediatrics", "MD Pediatrics", 10, "Mon,Wed,Sat", "09:00,10:00,11:00",
+     "Health care for infants, children and teenagers.", True),
+    ("SP032", "Dr. Arun Prakash", "Pediatrics", "DCH, DNB Pediatrics", 14, "Tue,Thu", "10:00,11:00",
+     "Childhood asthma, allergies and vaccinations.", True),
+    ("SP033", "Dr. Nisha Varghese", "Pediatrics", "MD Pediatrics", 5, "Fri", "14:00,15:00,16:00",
+     "Newborn care and child growth checks.", True),
+    # ---- Oncology ----
+    ("SP009", "Dr. Nandini Bose", "Oncology", "MD, DM Medical Oncology", 16, "Mon,Thu", "10:00,11:00,12:00",
+     "Treatment planning and follow-up for cancers and tumors.", True),
+    ("SP034", "Dr. Suresh Kumar", "Oncology", "MD, DM Oncology", 21, "Tue,Fri", "09:00,10:00",
+     "General oncology consultations and second opinions.", True),
+    ("SP035", "Dr. Divya Rao", "Oncology", "MD, DM Medical Oncology", 9, "Wed,Sat", "11:00,12:00",
+     "Medical oncologist: chemotherapy and targeted therapy.", True),
+    ("SP036", "Dr. Kiran Sharma", "Oncology", "MS, MCh Surgical Oncology", 12, "Mon,Wed", "14:00,15:00",
+     "Surgical oncologist: tumor removal surgery.", True),
+    # ---- Infectious Disease ----
+    ("SP010", "Dr. Imran Qureshi", "Infectious Disease", "MD, Fellowship in Infectious Diseases", 13,
+     "Tue,Fri", "09:00,10:00,11:00", "HIV/AIDS care, tuberculosis and complex infections.", True),
+    ("SP037", "Dr. Lata Menon", "Infectious Disease", "MD Medicine, Fellowship in HIV Medicine", 10,
+     "Mon,Thu", "14:00,15:00", "HIV treatment and long-term follow-up.", True),
+    ("SP038", "Dr. George Abraham", "Infectious Disease", "MD, DNB Infectious Diseases", 6, "Wed,Sat",
+     "10:00,11:00", "Tropical and recurring infections.", True),
+    # ---- Endocrinology ----
+    ("SP011", "Dr. Deepa Krishnan", "Endocrinology", "MD, DM Endocrinology", 12, "Mon,Wed", "14:00,15:00",
+     "Diabetes, thyroid disorders and hormonal problems.", True),
+    ("SP039", "Dr. Ajay Malhotra", "Endocrinology", "MD, DM Endocrinology", 18, "Tue,Fri", "10:00,11:00",
+     "Type 1 and type 2 diabetes management.", True),
+    ("SP040", "Dr. Swati Kapoor", "Endocrinology", "DNB Endocrinology", 7, "Thu,Sat", "09:00,10:00",
+     "Thyroid and PCOS-related hormonal care.", True),
+    # ---- Nephrology ----
+    ("SP012", "Dr. Harish Varma", "Nephrology", "MD, DM Nephrology", 15, "Tue,Thu", "10:00,11:00",
+     "Chronic kidney disease, kidney failure and dialysis planning.", True),
+    ("SP041", "Dr. Rekha Subramanian", "Nephrology", "MD, DM Nephrology", 11, "Mon,Fri", "14:00,15:00",
+     "Kidney disease in diabetes and hypertension.", True),
+    ("SP042", "Dr. Vivek Chandra", "Nephrology", "DNB Nephrology", 6, "Wed,Sat", "09:00,10:00",
+     "Dialysis care and kidney transplant follow-up.", True),
+    # ---- Pulmonology ----
+    ("SP013", "Dr. Sunita Joshi", "Pulmonology", "MD Pulmonary Medicine", 12, "Wed,Fri", "11:00,12:00,15:00",
+     "Asthma, COPD and long-term breathing problems.", True),
+    ("SP043", "Dr. Mohan Das", "Pulmonology", "MD Respiratory Medicine", 16, "Mon,Thu", "09:00,10:00",
+     "COPD, lung function testing and smoking-related lung disease.", True),
+    ("SP044", "Dr. Anjali Sen", "Pulmonology", "DNB Respiratory Diseases", 7, "Tue,Sat", "14:00,15:00",
+     "Asthma and allergy-related breathing problems.", True),
+    # ---- Urology ----
+    ("SP014", "Dr. Karthik Raman", "Urology", "MS, MCh Urology", 14, "Mon,Thu", "15:00,16:00",
+     "Kidney stones, prostate and urinary tract problems.", True),
+    ("SP045", "Dr. Prakash Rao", "Urology", "MS, MCh Urology", 20, "Tue,Fri", "10:00,11:00",
+     "Prostate problems in older men.", True),
+    ("SP046", "Dr. Sana Mirza", "Urology", "DNB Urology", 6, "Wed,Sat", "09:00,10:00",
+     "Kidney stones and urinary infections.", True),
+    # ---- Gynecology ----
+    ("SP015", "Dr. Ayesha Khan", "Gynecology", "MS Obstetrics & Gynecology", 13, "Tue,Wed,Sat",
+     "10:00,11:00,12:00", "PCOS, endometriosis, menstrual and women's health problems.", True),
+    ("SP047", "Dr. Uma Narayan", "Gynecology", "MD Obstetrics & Gynecology", 18, "Mon,Thu", "14:00,15:00",
+     "Menopause care and pelvic pain.", True),
+    ("SP048", "Dr. Ritu Agarwal", "Gynecology", "DNB Obstetrics & Gynecology", 8, "Fri", "09:00,10:00,11:00",
+     "Irregular periods and fertility concerns.", True),
+    # ---- Psychiatry ----
+    ("SP016", "Dr. Manoj Pillai", "Psychiatry", "MD Psychiatry", 15, "Mon,Wed,Fri", "16:00,17:00",
+     "Depression, anxiety disorders and other mental health conditions.", True),
+    ("SP049", "Dr. Shreya Bhatt", "Psychiatry", "MD Psychiatry", 9, "Tue,Thu", "10:00,11:00",
+     "Anxiety, panic attacks and stress-related problems.", True),
+    ("SP050", "Dr. Nikhil Jain", "Psychiatry", "DNB Psychiatry", 6, "Sat", "09:00,10:00,11:00",
+     "Sleep problems and mood disorders.", True),
+    # ---- Ophthalmology ----
+    ("SP017", "Dr. Radhika Menon", "Ophthalmology", "MS Ophthalmology", 12, "Tue,Thu,Sat", "09:00,10:00",
+     "Cataract, glaucoma, vision problems and other eye diseases.", True),
+    ("SP051", "Dr. Vinod Kumar", "Ophthalmology", "MS Ophthalmology", 22, "Mon,Wed", "14:00,15:00",
+     "Cataract surgery and diabetic eye checks.", True),
+    ("SP052", "Dr. Tanya Roy", "Ophthalmology", "DNB Ophthalmology", 5, "Fri", "10:00,11:00",
+     "Red eye, eye infections and vision tests.", True),
+    # ---- Rheumatology ----
+    ("SP018", "Dr. Sameer Gupta", "Rheumatology", "MD, DM Rheumatology", 14, "Wed,Sat", "14:00,15:00",
+     "Arthritis, lupus, gout and other joint and autoimmune conditions.", True),
+    ("SP053", "Dr. Padma Lakshmi", "Rheumatology", "MD, DM Rheumatology", 17, "Mon,Thu", "10:00,11:00",
+     "Rheumatoid arthritis and long-term joint care.", True),
+    ("SP054", "Dr. Rohit Saxena", "Rheumatology", "DNB Rheumatology", 7, "Tue,Fri", "15:00,16:00",
+     "Gout and osteoarthritis.", True),
+    # ---- inactive demo doctor (shows that inactive doctors are filtered out) ----
+    ("SP055", "Dr. Gopal Iyer", "Cardiology", "MD, DM Cardiology", 30, "Mon", "09:00",
+     "Retired. Kept to demonstrate that inactive doctors are never shown.", False),
+]
